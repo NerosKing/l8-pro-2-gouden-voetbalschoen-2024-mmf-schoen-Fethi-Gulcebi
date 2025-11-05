@@ -1,0 +1,16 @@
+{
+  "name": "vrijwilligers-platform",
+  "version": "1.0.0",
+  "description": "Vrijwilligers Platform met PHP en Tailwind CSS",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/input.css -o ./public/assets/css/style.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./public/assets/css/style.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
+
